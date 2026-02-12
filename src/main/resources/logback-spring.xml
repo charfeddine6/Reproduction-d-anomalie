@@ -1,0 +1,20 @@
+    <configuration>
+
+        <!-- Appender Console -->
+        <appender name="CONSOLE"
+                  class="ch.qos.logback.core.ConsoleAppender">
+            <encoder>
+                <pattern>%d{HH:mm:ss} %-5level %logger - %msg%n</pattern>
+            </encoder>
+        </appender>
+
+        <!-- Appender REST vers Agent B -->
+        <appender name="REST"
+                  class="org.example.test.RestLogAppender" />
+
+        <root level="INFO">
+            <appender-ref ref="CONSOLE"/>
+            <appender-ref ref="REST"/>
+        </root>
+
+    </configuration>
